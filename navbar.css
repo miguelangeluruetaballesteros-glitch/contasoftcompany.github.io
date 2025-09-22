@@ -1,0 +1,32 @@
+/* Fondo del navbar */
+.navbar {
+  background-color: black !important; /* azul personalizado */
+  position: sticky;
+}
+
+/* Color de los links del nav */
+.navbar .nav-link {
+  color: #ffffff !important; /* texto blanco */
+  transition: color 0.3s ease;
+}
+
+/* Hover en los links */
+.navbar .nav-link:hover {
+  color:gray!important; /* amarillo al pasar el mouse */
+}
+
+/* Botón hamburguesa (móvil) */
+.navbar-toggler {
+  border-color: white;
+  color: white;
+}
+
+/* Botón estilo Bootstrap personalizado */
+.btn-custom {
+  background-color: white; /* amarillo */
+  color: #000000;
+  border: none;
+}
+.btn-custom:hover {
+  background-color: gray; /* más oscuro */
+}

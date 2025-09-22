@@ -1,0 +1,106 @@
+.team-section {
+  background: white; /* o el color que quieras */
+}
+
+
+.team-section h2 {
+  font-size: 2rem;
+  color: #222;
+  margin-bottom: 20px;
+}
+
+.team-section p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #444;
+}
+
+.team-section ul {
+  padding-left: 0;
+  margin-top: 15px;
+}
+
+.team-section ul li {
+  font-size: 1rem;
+  margin-bottom: 10px;
+  padding-left: 25px;
+  position: relative;
+  color: #333;
+}
+
+.team-section ul li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #28a745; /* Verde profesional */
+  font-weight: bold;
+}
+
+.team-section img {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border: 5px solid #fff;
+  border-radius: 50%;
+  box-shadow: 0px 5px 20px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+.team-section img:hover {
+  transform: scale(1.05); /* Animación al pasar el mouse */
+}
+
+
+/*team-section 2*/
+
+.team-section-2 {
+  background-color: black;
+}
+
+
+.team-section-2 h2 {
+  font-size: 2rem;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.team-section-2 p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: white;
+}
+
+.team-section-2 ul {
+  padding-left: 0;
+  margin-top: 15px;
+}
+
+.team-section-2 ul li {
+  font-size: 1rem;
+  margin-bottom: 10px;
+  padding-left: 25px;
+  position: relative;
+  color: white;
+}
+
+.team-section-2 ul li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #28a745; /* Verde profesional */
+  font-weight: bold;
+}
+
+.team-section-2 img {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border: 5px solid #fff;
+  border-radius: 50%;
+  box-shadow: 0px 5px 20px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+.team-section-2 img:hover {
+  transform: scale(1.05); /* Animación al pasar el mouse */
+}
